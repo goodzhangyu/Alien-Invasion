@@ -1,4 +1,5 @@
 import sys
+# 控制程序
 from settings import Settings
 import pygame
 
